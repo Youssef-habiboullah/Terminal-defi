@@ -1,0 +1,21 @@
+{
+  "title": "Eau Claire",
+  "tagline": "Savoir où trouver l'eau, avant d'avoir soif.",
+  "intro": "Exemple de contenu : remplacez ce fichier par les données de votre réponse au sujet national. Le site web ET le terminal lisent uniquement data.json.",
+  "stats": [
+    { "label": "Villages cartographiés", "value": 412, "max": 500, "unit": "" },
+    { "label": "Puits fonctionnels", "value": 318, "max": 412, "unit": "" },
+    { "label": "Habitants couverts", "value": 74, "max": 100, "unit": "%" }
+  ],
+  "sections": [
+    { "heading": "Le problème", "text": "Beaucoup de familles ignorent quel point d'eau fonctionne vraiment. Une marche de deux heures vers un puits à sec coûte une journée entière.", "bullets": [] },
+    { "heading": "Ce que fait l'application", "text": "Elle rassemble les signalements des habitants et montre l'état de chaque point d'eau.", "bullets": ["Signaler un puits en panne en 10 secondes", "Trouver le point d'eau fiable le plus proche", "Alerter les équipes de réparation"] },
+    { "heading": "Pour qui", "text": "Les habitants, les mairies et les associations de terrain.", "bullets": [] }
+  ],
+  "items": [
+    { "name": "Puits de Tevragh", "status": "ok", "note": "Vérifié hier" },
+    { "name": "Forage d'Arafat", "status": "panne", "note": "Pompe à remplacer" },
+    { "name": "Citerne de Teyarett", "status": "ok", "note": "Niveau à 80 %" }
+  ],
+  "footer": "Version 1 · à remplacer par vos données"
+}
